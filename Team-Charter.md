@@ -1,5 +1,5 @@
 # Desk Dash
-		C.Tiefenthaler, B. Steinmetz, D. McNew, S.TePaske
+C.Tiefenthaler, B. Steinmetz, D. McNew, S.TePaske
 ## General Information
 The title of our project is: “Project Food Delivery”. Our team members include Colby Tiefenthaler, Ben Steinmetz, Dylan McNew and Sam TePaske. 
 ## Abstract
@@ -8,7 +8,8 @@ Other delivery services do not specialize in campus food delivery. Students, Ins
 ## Scope
 We plan to release our product on AWS (Amazon Web Services) if possible or, alternatively a private server if possible. Access to internet, adequate/modern device to access and order services are minimum requirements. Our team will be using PHP, JavaScript and HTML. We will be utilizing Visual Studio (VS) Code for the development platform (IDE). Our project does not deliver food to individuals outside of college campuses. Our minimum criteria for success include the following: Easy, modern navigation implementation, customer login and the ability to add food items to a cart. If time permits, we plan on attempting to implement an employee side interface (select orders to deliver, details, etc.). Alternatively, a Client-side implementation of a notification system (Receive notification that order is being delivered.).
 ## Potential Pitfalls
-	* Having a Clunky or ugly website. We intend to mitigate this issue by implementing modern web design and by utilizing creative, visual design on our webpage. These articles have provided good reference for us. 
+
+* Having a Clunky or ugly website. We intend to mitigate this issue by implementing modern web design and by utilizing creative, visual design on our webpage. These articles have provided good reference for us. 
  Creative Layouts: https://tympanus.net/codrops/2013/01/24/creative-layouts-and-interactions-in-web-design/
 
  Image Depth: https://tympanus.net/codrops/2013/02/27/image-techniques-for-creating-depth-in-web-design/

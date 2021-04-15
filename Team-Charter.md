@@ -10,9 +10,10 @@ We plan to release our product on AWS (Amazon Web Services) if possible or, alte
 ## Potential Pitfalls
 
 * Having a Clunky or ugly website. We intend to mitigate this issue by implementing modern web design and by utilizing creative, visual design on our webpage. These articles have provided good reference for us. 
- Creative Layouts: https://tympanus.net/codrops/2013/01/24/creative-layouts-and-interactions-in-web-design/
+ 
+Creative Layouts: https://tympanus.net/codrops/2013/01/24/creative-layouts-and-interactions-in-web-design/
 
- Image Depth: https://tympanus.net/codrops/2013/02/27/image-techniques-for-creating-depth-in-web-design/
+Image Depth: https://tympanus.net/codrops/2013/02/27/image-techniques-for-creating-depth-in-web-design/
 
 * Member availability. We intend to mitigate this potential pitfall by communicating schedules and availability effectively as well as making full use of our time. 
 * Individual Workload. This pitfall may be difficult to manage, however, we intend to work diligently and assist one another if assistance is needed. 

@@ -1,6 +1,6 @@
 # Desk Dash
 		C.Tiefenthaler, B. Steinmetz, D. McNew, S.TePaske
-General Information
+## General Information
 The title of our project is: “Project Food Delivery”. Our team members include Colby Tiefenthaler, Ben Steinmetz, Dylan McNew and Sam TePaske. 
 ## Abstract
 Potential customers include College Students, Instructors and Staff members at universities, colleges and other campus environments. 

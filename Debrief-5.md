@@ -10,10 +10,11 @@
 
 ### 3. If your team decided to continue with the project, what would it focus on in the next iteration?
 We would focus on:
-* login php and login sql in order to save users
-* order page to include menu items
-* order page css
-* security audit
+* Sync up sessions to save more private info for the users
+* Working to integrate other websites to pull in their specific menus
+* Designing a mobile app for desk dash
+* 100% bug free code and design
+* Full testing for validation and potential security gaps
 
 ### 4. Describe any additional concerns or obstacles to success your team has.
-* Overall backlog and the amount of time to finish each item to full extent
+* Overall time to complete the entire web design we have come to envision

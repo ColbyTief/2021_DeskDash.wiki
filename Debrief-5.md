@@ -19,3 +19,4 @@ We would focus on:
 ### 4. Describe any additional concerns or obstacles to success your team has.
 * Overall time to complete the entire web design we have come to envision
 * The live website we use does not hold session data when changing pages
+* The live server seems to not allow page redirects
